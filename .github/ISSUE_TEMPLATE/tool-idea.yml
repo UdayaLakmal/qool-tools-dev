@@ -1,0 +1,14 @@
+name: Tool idea
+description: Suggest a new tool, or something to add to an existing one
+title: "[Idea] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+    validations:
+      required: true
+  - type: input
+    id: today
+    attributes:
+      label: How do you do it today?

@@ -1,0 +1,24 @@
+name: Wrong result or rate
+description: A tool gives a wrong answer, or a rate is out of date
+title: "[Wrong] "
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: The address of the page
+      placeholder: https://qool.tools/json-formatter
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you enter, and what did you get?
+      description: Please leave out personal details. Issues are public.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it be?
+      description: For a rate, please link to the official source
